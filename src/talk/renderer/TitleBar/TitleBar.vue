@@ -4,6 +4,7 @@
   -->
 
 <script setup lang="ts">
+import BandwidthMeterPill from './components/BandwidthMeterPill.vue'
 import DevMenu from './components/DevMenu.vue'
 import MainMenu from './components/MainMenu.vue'
 import UserMenu from './components/UserMenu.vue'
@@ -40,6 +41,8 @@ const { isDevMode } = useDevMode()
 			</template>
 
 			<div class="spacer" />
+
+			<BandwidthMeterPill />
 
 			<div v-if="isDevMode" class="title-bar__item" data-theme-dark>
 				<DevMenu />
